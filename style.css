@@ -74,3 +74,42 @@ h1 {
   margin-top: 30px;
   color: #94a3b8;
 }
+
+.video-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+
+  background: #ef4444;
+  color: white;
+
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+
+  transition: 0.3s;
+}
+
+.video-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+.insta-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+
+  background: #b01481;
+  color: white;
+
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+
+  transition: 0.3s;
+}
+
+.insta-btn:hover {
+  background: #9d1875;
+  transform: scale(1.05);
+}

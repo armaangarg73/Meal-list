@@ -31,7 +31,8 @@ function renderMeals(meals) {
     const category = m?.strCategory || "No category";
     const image = m?.strMealThumb || "No image";
     const instructions = m?.strInstructions.slice(0, 80) + "..." || "No name";
-
+    const video = m?.strYoutube || "#";
+    const insta = m?.strSource || "No source";
     const card = document.createElement("div");
     card.className = "card";
     card.innerHTML = `
@@ -39,6 +40,12 @@ function renderMeals(meals) {
   <p class="name">${name}</p>
   <p class="category">🍽 ${category}</p>
   <p class="instructions">${instructions}</p>
+   <a href="${video}" target="_blank" class="video-btn">
+    ▶ Watch Recipe
+  </a>
+  <a href = "${insta}" target="_blank" class="insta-btn">
+    📸 View Source
+  </a>
 `;
 
     container.appendChild(card);
